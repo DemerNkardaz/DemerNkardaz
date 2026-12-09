@@ -31,27 +31,27 @@ directly&nbsp;from&nbsp;
 
 ### Primary Tools & Technologies
 
-<a href="https://rust-lang.org" target="_blank"><img src="svg/skill-icons/Badge-Rust.svg" height="32" title="Rust"/></a>
-<a href="https://www.typescriptlang.org" target="_blank"><img src="svg/skill-icons/Badge-TypeScript.svg" height="32" title="TypeScript"/></a>
-<a href="https://sass-lang.com" target="_blank"><img src="svg/skill-icons/Badge-SCSS.svg" height="32" title="Sass (Scss)"/></a>
-<a href="https://en.wikipedia.org/wiki/SVG" target="_blank"><img src="svg/skill-icons/Badge-SVG.svg" height="32" title="Scalable Vector Graphics"/></a>
-<a href="https://typst.app" target="_blank"><img src="svg/skill-icons/Badge-Typst.svg" height="32" title="Typst"/></a>
-<a href="https://dioxuslabs.com" target="_blank"><img src="svg/skill-icons/Badge-Dioxus.svg" height="32" title="Dioxus"/></a>
-<a href="https://surrealdb.com" target="_blank"><img src="svg/skill-icons/Badge-SurrealDB.svg" height="32" title="SurrealDB"/></a>
-<a href="https://projectfluent.org" target="_blank"><img src="svg/skill-icons/Badge-Fluent.svg" height="32" title="Fluent"/></a>
-<a href="https://vuejs.org" target="_blank"><img src="svg/skill-icons/Badge-Vue.svg" height="32" title="Vue"/></a>
-<a href="https://vite.dev" target="_blank"><img src="svg/skill-icons/Badge-Vite.svg" height="32" title="Vite"/></a>
-<a href="https://nodejs.org/" target="_blank"><img src="svg/skill-icons/Badge-NodeJS.svg" height="32" title="NodeJS"/></a>
-<a href="https://unocss.dev" target="_blank"><img src="svg/skill-icons/Badge-UnoCSS.svg" height="32" title="UnoCSS"/></a>
-<a href="https://webassembly.org" target="_blank"><img src="svg/skill-icons/Badge-WebAssembly.svg" height="32" title="WebAssembly"/></a>
+<a href="https://rust-lang.org" target="_blank"><img src="svg/skill-icons/Badge-Rust.svg" height="28" title="Rust"/></a>
+<a href="https://www.typescriptlang.org" target="_blank"><img src="svg/skill-icons/Badge-TypeScript.svg" height="28" title="TypeScript"/></a>
+<a href="https://sass-lang.com" target="_blank"><img src="svg/skill-icons/Badge-SCSS.svg" height="28" title="Sass (Scss)"/></a>
+<a href="https://en.wikipedia.org/wiki/SVG" target="_blank"><img src="svg/skill-icons/Badge-SVG.svg" height="28" title="Scalable Vector Graphics"/></a>
+<a href="https://typst.app" target="_blank"><img src="svg/skill-icons/Badge-Typst.svg" height="28" title="Typst"/></a>
+<a href="https://dioxuslabs.com" target="_blank"><img src="svg/skill-icons/Badge-Dioxus.svg" height="28" title="Dioxus"/></a>
+<a href="https://surrealdb.com" target="_blank"><img src="svg/skill-icons/Badge-SurrealDB.svg" height="28" title="SurrealDB"/></a>
+<a href="https://projectfluent.org" target="_blank"><img src="svg/skill-icons/Badge-Fluent.svg" height="28" title="Fluent"/></a>
+<a href="https://vuejs.org" target="_blank"><img src="svg/skill-icons/Badge-Vue.svg" height="28" title="Vue"/></a>
+<a href="https://vite.dev" target="_blank"><img src="svg/skill-icons/Badge-Vite.svg" height="28" title="Vite"/></a>
+<a href="https://nodejs.org/" target="_blank"><img src="svg/skill-icons/Badge-NodeJS.svg" height="28" title="NodeJS"/></a>
+<a href="https://unocss.dev" target="_blank"><img src="svg/skill-icons/Badge-UnoCSS.svg" height="28" title="UnoCSS"/></a>
+<a href="https://webassembly.org" target="_blank"><img src="svg/skill-icons/Badge-WebAssembly.svg" height="28" title="WebAssembly"/></a>
 
 ### Software used
 
-<a href="https://www.affinity.studio" target="_blank"><img src="svg/skill-icons/Badge-Affinity.svg" height="32" title="Affinity"/></a>
-<a href="https://www.blender.org" target="_blank"><img src="svg/skill-icons/Badge-Blender.svg" height="32" title="Blender"/></a>
-<a href="https://code.visualstudio.com" target="_blank"><img src="svg/skill-icons/Badge-VSCode.svg" height="32" title="Visual Sutdio Code"/></a>
-<a href="https://obsidian.md/" target="_blank"><img src="svg/skill-icons/Badge-Obsidian.svg" height="32" title="Obsidian"/></a>
-<a href="https://www.firefox.com/" target="_blank"><img src="svg/skill-icons/Badge-Firefox.svg" height="32" title="Firefox"/></a>
+<a href="https://www.affinity.studio" target="_blank"><img src="svg/skill-icons/Badge-Affinity.svg" height="28" title="Affinity"/></a>
+<a href="https://www.blender.org" target="_blank"><img src="svg/skill-icons/Badge-Blender.svg" height="28" title="Blender"/></a>
+<a href="https://code.visualstudio.com" target="_blank"><img src="svg/skill-icons/Badge-VSCode.svg" height="28" title="Visual Sutdio Code"/></a>
+<a href="https://obsidian.md/" target="_blank"><img src="svg/skill-icons/Badge-Obsidian.svg" height="28" title="Obsidian"/></a>
+<a href="https://www.firefox.com/" target="_blank"><img src="svg/skill-icons/Badge-Firefox.svg" height="28" title="Firefox"/></a>
 
 ## Contact
 
