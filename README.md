@@ -103,6 +103,7 @@ modes.
     •
     <i>Early development stage</i>
     •
+    <img align="right" src="https://wakatime.com/badge/user/e572f348-6192-4188-a508-7efe46e45cd5/project/1677f8bd-3eff-4888-bcf5-db7c8cdfa684.svg?style=social" title="Hours spent working on the project" alt="WakaTime"/>
   </sub>
 </div>
 
