@@ -31,10 +31,10 @@ directly&nbsp;from&nbsp;
 
 ### Primary Tools & Technologies
 
-<img src="svg/skill-icons/Badge-Rust.svg" height="24" title="Rust"/>
-<img src="svg/skill-icons/Badge-TypeScript.svg" height="24" title="TypeScript"/>
-<img src="svg/skill-icons/Badge-SCSS.svg" height="24" title="Sass (Scss)"/>
-<img src="svg/skill-icons/Badge-SVG.svg" height="24" title="Scalable Vector Graphics"/>
+<a href="https://rust-lang.org" target="_blank"><img src="svg/skill-icons/Badge-Rust.svg" height="24" title="Rust"/></a>
+<a href="https://www.typescriptlang.org" target="_blank"><img src="svg/skill-icons/Badge-TypeScript.svg" height="24" title="TypeScript"/></a>
+<a href="https://sass-lang.com" target="_blank"><img src="svg/skill-icons/Badge-SCSS.svg" height="24" title="Sass (Scss)"/></a>
+<a href="https://en.wikipedia.org/wiki/SVG" target="_blank"><img src="svg/skill-icons/Badge-SVG.svg" height="24" title="Scalable Vector Graphics"/></a>
 <a href="https://typst.app" target="_blank"><img src="svg/skill-icons/Badge-Typst.svg" height="24" title="Typst"/></a>
 <a href="https://dioxuslabs.com" target="_blank"><img src="svg/skill-icons/Badge-Dioxus.svg" height="24" title="Dioxus"/></a>
 <a href="https://surrealdb.com" target="_blank"><img src="svg/skill-icons/Badge-SurrealDB.svg" height="24" title="SurrealDB"/></a>
