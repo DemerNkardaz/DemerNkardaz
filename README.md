@@ -6,9 +6,9 @@
 
 <img src="svg/YallaNkardaz_WhiteHeart_with_BlackTear.svg" align="right" width="64">
 
-I’m **Yalla Nkardaz**, a web & software development enthusiast. I love bringing
-my own ideas to life using various tools such as [Vue](https://vuejs.org/) or
-[Rust](https://www.rust-lang.org/).
+I’m **Yalla Nkardaz**, a web, software development and creatire enthusiast. I
+enjoy bringing my own ideas to life through programming, design, and various
+forms of digital creation.
 
 I’m also a 2D–3D artist, designer, fiction writer, and worldbuilder — a hobbyist
 looking for ways to express inner thoughts and emotions through creativity.
@@ -31,27 +31,27 @@ directly&nbsp;from&nbsp;
 
 ### Primary Tools & Technologies
 
-<a href="https://rust-lang.org" target="_blank"><img src="svg/skill-icons/Badge-Rust.svg" height="24" title="Rust"/></a>
-<a href="https://www.typescriptlang.org" target="_blank"><img src="svg/skill-icons/Badge-TypeScript.svg" height="24" title="TypeScript"/></a>
-<a href="https://sass-lang.com" target="_blank"><img src="svg/skill-icons/Badge-SCSS.svg" height="24" title="Sass (Scss)"/></a>
-<a href="https://en.wikipedia.org/wiki/SVG" target="_blank"><img src="svg/skill-icons/Badge-SVG.svg" height="24" title="Scalable Vector Graphics"/></a>
-<a href="https://typst.app" target="_blank"><img src="svg/skill-icons/Badge-Typst.svg" height="24" title="Typst"/></a>
-<a href="https://dioxuslabs.com" target="_blank"><img src="svg/skill-icons/Badge-Dioxus.svg" height="24" title="Dioxus"/></a>
-<a href="https://surrealdb.com" target="_blank"><img src="svg/skill-icons/Badge-SurrealDB.svg" height="24" title="SurrealDB"/></a>
-<a href="https://projectfluent.org" target="_blank"><img src="svg/skill-icons/Badge-Fluent.svg" height="24" title="Fluent"/></a>
-<a href="https://vuejs.org" target="_blank"><img src="svg/skill-icons/Badge-Vue.svg" height="24" title="Vue"/></a>
-<a href="https://vite.dev" target="_blank"><img src="svg/skill-icons/Badge-Vite.svg" height="24" title="Vite"/></a>
-<a href="https://nodejs.org/" target="_blank"><img src="svg/skill-icons/Badge-NodeJS.svg" height="24" title="NodeJS"/></a>
-<a href="https://unocss.dev" target="_blank"><img src="svg/skill-icons/Badge-UnoCSS.svg" height="24" title="UnoCSS"/></a>
-<a href="https://webassembly.org" target="_blank"><img src="svg/skill-icons/Badge-WebAssembly.svg" height="24" title="WebAssembly"/></a>
+<a href="https://rust-lang.org" target="_blank"><img src="svg/skill-icons/Badge-Rust.svg" height="32" title="Rust"/></a>
+<a href="https://www.typescriptlang.org" target="_blank"><img src="svg/skill-icons/Badge-TypeScript.svg" height="32" title="TypeScript"/></a>
+<a href="https://sass-lang.com" target="_blank"><img src="svg/skill-icons/Badge-SCSS.svg" height="32" title="Sass (Scss)"/></a>
+<a href="https://en.wikipedia.org/wiki/SVG" target="_blank"><img src="svg/skill-icons/Badge-SVG.svg" height="32" title="Scalable Vector Graphics"/></a>
+<a href="https://typst.app" target="_blank"><img src="svg/skill-icons/Badge-Typst.svg" height="32" title="Typst"/></a>
+<a href="https://dioxuslabs.com" target="_blank"><img src="svg/skill-icons/Badge-Dioxus.svg" height="32" title="Dioxus"/></a>
+<a href="https://surrealdb.com" target="_blank"><img src="svg/skill-icons/Badge-SurrealDB.svg" height="32" title="SurrealDB"/></a>
+<a href="https://projectfluent.org" target="_blank"><img src="svg/skill-icons/Badge-Fluent.svg" height="32" title="Fluent"/></a>
+<a href="https://vuejs.org" target="_blank"><img src="svg/skill-icons/Badge-Vue.svg" height="32" title="Vue"/></a>
+<a href="https://vite.dev" target="_blank"><img src="svg/skill-icons/Badge-Vite.svg" height="32" title="Vite"/></a>
+<a href="https://nodejs.org/" target="_blank"><img src="svg/skill-icons/Badge-NodeJS.svg" height="32" title="NodeJS"/></a>
+<a href="https://unocss.dev" target="_blank"><img src="svg/skill-icons/Badge-UnoCSS.svg" height="32" title="UnoCSS"/></a>
+<a href="https://webassembly.org" target="_blank"><img src="svg/skill-icons/Badge-WebAssembly.svg" height="32" title="WebAssembly"/></a>
 
 ### Software used
 
-<a href="https://www.affinity.studio" target="_blank"><img src="svg/skill-icons/Badge-Affinity.svg" height="24" title="Affinity"/></a>
-<a href="https://www.blender.org" target="_blank"><img src="svg/skill-icons/Badge-Blender.svg" height="24" title="Blender"/></a>
-<a href="https://code.visualstudio.com" target="_blank"><img src="svg/skill-icons/Badge-VSCode.svg" height="24" title="Visual Sutdio Code"/></a>
-<a href="https://obsidian.md/" target="_blank"><img src="svg/skill-icons/Badge-Obsidian.svg" height="24" title="Obsidian"/></a>
-<a href="https://www.firefox.com/" target="_blank"><img src="svg/skill-icons/Badge-Firefox.svg" height="24" title="Firefox"/></a>
+<a href="https://www.affinity.studio" target="_blank"><img src="svg/skill-icons/Badge-Affinity.svg" height="32" title="Affinity"/></a>
+<a href="https://www.blender.org" target="_blank"><img src="svg/skill-icons/Badge-Blender.svg" height="32" title="Blender"/></a>
+<a href="https://code.visualstudio.com" target="_blank"><img src="svg/skill-icons/Badge-VSCode.svg" height="32" title="Visual Sutdio Code"/></a>
+<a href="https://obsidian.md/" target="_blank"><img src="svg/skill-icons/Badge-Obsidian.svg" height="32" title="Obsidian"/></a>
+<a href="https://www.firefox.com/" target="_blank"><img src="svg/skill-icons/Badge-Firefox.svg" height="32" title="Firefox"/></a>
 
 ## Contact
 
@@ -67,10 +67,6 @@ directly&nbsp;from&nbsp;
 ```text
 473F 0499 8177 E8E6 D358  F30D 58A9 17E8 0A57 6E03
 ```
-
-## Support
-
-<a href='https://ko-fi.com/A0A21ECJOS' target='_blank'><img height='48' src='https://storage.ko-fi.com/cdn/kofi2.png?v=6' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
 ## Featured Projects
 
@@ -110,7 +106,9 @@ modes.
   </sub>
 </div>
 
----
+## Support
+
+## <a href='https://ko-fi.com/A0A21ECJOS' target='_blank'><img height='48' src='https://storage.ko-fi.com/cdn/kofi2.png?v=6' alt='Buy Me a Coffee at ko-fi.com' /></a> <!-- rumdl-disable-line line-length -->
 
 <p align="center">
 <img src="svg/theta.svg" width="42">&hairsp;<img src="svg/uranus.svg" width="42">&hairsp;<img src="svg/sulfur.svg" width="42">&hairsp;<img src="svg/chiron.svg" width="42">&hairsp;<img src="svg/femi.svg" width="42">&hairsp;<img src="svg/butterfly.svg" width="42">&hairsp;<img src="svg/white_heart.svg" width="42">&hairsp;<img src="svg/black_tear.svg" width="42">&hairsp;<img src="svg/maple.svg" width="42">&hairsp;<img src="svg/ice_cube.svg" width="42">&hairsp;<img src="svg/jester.svg" width="42">&hairsp;<img src="svg/blackthorn.svg" width="42"> 
