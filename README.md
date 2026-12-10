@@ -68,6 +68,37 @@ directly&nbsp;from&nbsp;
 473F 0499 8177 E8E6 D358  F30D 58A9 17E8 0A57 6E03
 ```
 
+## Personal Organization
+
+<div align="left">
+  <a href="https://github.com/NKARDAZ">
+    <img
+      src="https://avatars.githubusercontent.com/u/297005369"
+      width="76"
+      align="left"
+      hspace="16"
+    >
+  </a>
+
+  <h3>
+    <a href="https://github.com/NKARDAZ">NKARDAZ</a>
+    <br>
+    <sub>Arlequin’s Open Source</sub>
+  </h3>
+
+A personal umbrella organization for independent projects, creative work and
+open-source initiatives by me, spanning software development,
+developer tooling, digital design and other creative fields. It also serves as
+a central hub for dedicated project organizations and their respective
+development branches.
+
+  <sub>
+    • <a href="https://github.com/NKARDAZ">Browse Organization</a>
+    • Open Source Initiatives
+    •
+  </sub>
+</div>
+
 ## Featured Projects
 
 <div align="left">
